@@ -270,6 +270,15 @@ Full strategy in [`about-me/creative-builder-strategy.md`](../about-me/creative-
 | 2026-11-12 | [2027 Summer Intern: Global Procurement - MBA](https://www.jobilize.com/job/us-ny-purchase-2027-summer-intern-global-procurement-mba-pepsico-hiring) | PepsiCo | Harrison, New York | Corp Strategy | 1 | New |
 | 2026-11-12 | [2027 MBA Internship Program at Kraft Heinz Chicago, IL](https://bhawkmedia.com/jobs/job/2027-mba-internship-program-at-kraft-heinz-chicago-il-dXF6QkRyeHdHc0JmcFBOQjhHMHl4SEw4dHc9PQ==) | Kraft Heinz | Chicago, Illinois | Growth | 1 | New |
 | 2026-11-12 | [Summer 2027 MBA Corporate Finance Intern](https://jobs.accaglobal.com/job/14265366/summer-2027-mba-corporate-finance-intern/) | Acushnet Holdings Corp. | Massachusetts | Corp Strategy | 4 | New |
+| 2026-12-08 | [Macy's 2027 MBA Internship - Corporate Strategy](https://bebee.com/us/jobs/macys-2027-mba-internship-corporate-strategy-macys-new-york-new-york-10001--t7xk-1003535893) | Macy's | Various | Consulting | 4 | New |
+| 2026-12-08 | [MBA Intern: Corporate Strategy & Development (Summer 2027)](https://www.talent.com/view?id=646956983300336417) | Raytheon | Farmington, Connecticut | Corp Strategy | 4 | New |
+| 2026-12-08 | [USA - Consulting - Health - MBA Intern - Summer 2027](https://talents.vaia.com/companies/ernst-and-young/minneapolis/usa-consulting-health-mba-intern-summer-2027-268139475/) | Ernst and Young | Minneapolis, Kansas | Consulting | 4 | New |
+| 2026-12-08 | [Summer 2027 Intern - Americas Division MBA 97007](https://www.jobilize.com/job/us-beaverton-summer-2027-intern-americas-division-mba-97007-simon) | Simon Kucher | Beaverton, Oregon | Consulting | 4 | New |
+| 2026-12-08 | [Summer 2027 MBA Internship – Enterprise Growth](https://builtin.com/job/summer-2027-mba-internship-enterprise-growth/11704601) | Humana | Hopewell, Virginia | Growth | 4 | New |
+| 2026-12-08 | [Summer 2027 Internship: Analyst, Strategy & Operations](https://www.linkedin.com/jobs/view/summer-2027-internship-analyst-strategy-operations-at-qts-data-centers-4489638829) | QTS Data Centers | Peachtree Corners, Georgia | Corp Strategy | 4 | New |
+| 2026-12-08 | [Workforce and Rewards Summer Intern- Boston MA- College Program 2027](https://careers.marsh.com/global/en/job/R_370715/Workforce-and-Rewards-Summer-Intern-Boston-MA-College-Program-2027) | Mercer | Boston, Massachusetts | Consulting | 4 | New |
+| 2026-12-08 | [2027 Summer Analyst Internship, Inclusive Cities](https://www.talent.com/view?id=647897495248569716) | HR&A Advisors | Dallas, Texas | Corp Strategy | 4 | New |
+| 2026-12-08 | [Finance and Strategy Intern (Summer 2027)](https://www.welcometothejungle.com/en/companies/robinhood/jobs/finance-and-strategy-intern-summer-2027_menlo-park-ca_i7rgt7je) | Robinhood | New York, New York | Corp Strategy | 4 | New |
 ---
 
 ## Companies to Watch
