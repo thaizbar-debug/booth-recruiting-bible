@@ -279,6 +279,8 @@ Full strategy in [`about-me/creative-builder-strategy.md`](../about-me/creative-
 | 2026-12-08 | [Workforce and Rewards Summer Intern- Boston MA- College Program 2027](https://careers.marsh.com/global/en/job/R_370715/Workforce-and-Rewards-Summer-Intern-Boston-MA-College-Program-2027) | Mercer | Boston, Massachusetts | Consulting | 4 | New |
 | 2026-12-08 | [2027 Summer Analyst Internship, Inclusive Cities](https://www.talent.com/view?id=647897495248569716) | HR&A Advisors | Dallas, Texas | Corp Strategy | 4 | New |
 | 2026-12-08 | [Finance and Strategy Intern (Summer 2027)](https://www.welcometothejungle.com/en/companies/robinhood/jobs/finance-and-strategy-intern-summer-2027_menlo-park-ca_i7rgt7je) | Robinhood | New York, New York | Corp Strategy | 4 | New |
+| 2026-12-10 | [Brand Marketing MBA Intern, Joico](https://us.trabajo.org/job-5003-8978fb6d6ccb26b2e531b94bdcf6b34f) | Henkel | Connecticut | CPG Brand | 4 | New |
+| 2026-12-10 | [MBA Intern - Commercial Strategy (Remote, Part-Time)](https://talents.vaia.com/companies/tierra/new-york/mba-intern-commercial-strategy-remote-part-time-272904578/) | Tierra | New York, New York | BD Strategy | 4 | New |
 ---
 
 ## Companies to Watch
