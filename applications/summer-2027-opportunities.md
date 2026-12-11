@@ -281,6 +281,14 @@ Full strategy in [`about-me/creative-builder-strategy.md`](../about-me/creative-
 | 2026-12-08 | [Finance and Strategy Intern (Summer 2027)](https://www.welcometothejungle.com/en/companies/robinhood/jobs/finance-and-strategy-intern-summer-2027_menlo-park-ca_i7rgt7je) | Robinhood | New York, New York | Corp Strategy | 4 | New |
 | 2026-12-10 | [Brand Marketing MBA Intern, Joico](https://us.trabajo.org/job-5003-8978fb6d6ccb26b2e531b94bdcf6b34f) | Henkel | Connecticut | CPG Brand | 4 | New |
 | 2026-12-10 | [MBA Intern - Commercial Strategy (Remote, Part-Time)](https://talents.vaia.com/companies/tierra/new-york/mba-intern-commercial-strategy-remote-part-time-272904578/) | Tierra | New York, New York | BD Strategy | 4 | New |
+| 2026-12-11 | [Food Category Growth Strategist at Unilever Hoboken, NJ](https://pococreeklabradoodles.com/jobs/job/food-category-growth-strategist-at-unilever-hoboken-nj-VW9INE1IV0plTjd5RDRqUkVsK1FBTXdBWWc9PQ==) | Unilever | Hoboken, New Jersey | Growth | 1 | New |
+| 2026-12-11 | [Summer 2027 MBA Internship – Strategy and Operations](https://builtin.com/job/summer-2027-mba-internship-strategy-and-operations/11319437) | Humana | Arlington, Virginia | Corp Strategy | 4 | New |
+| 2026-12-11 | [Summer 2027 Intern - Americas Division MBA 22193](https://www.jobilize.com/amp/job/us-va-woodbridge-summer-2027-intern-americas-division-mba-22193-simon) | Simon Kucher | Woodbridge, Virginia | Consulting | 4 | New |
+| 2026-12-11 | [Summer Internship 2027 - Early Talent - Armonk, NY, USA](https://www.efinancialcareers.com/jobs-United_States-NY-Armonk-Summer_Internship_2027_-_Early_Talent.id25071367) | Swiss Re | Armonk, New York | Consulting | 4 | New |
+| 2026-12-11 | [Internship Business Consulting](https://interninsider.me/internships/forvis-mazars/internship-business-consulting-22736234-624b-4a11-a17e-a64ff4350cb1) | Forvis Mazars | Charlotte, North Carolina | Consulting | 4 | New |
+| 2026-12-11 | [Associate, Public Sector Services (PSS)](https://interninsider.me/internships/alvarez-marsal/associate-public-sector-services-pss-3dcfdb70-26b9-4b9a-93fd-a2c4e692241a) | Alvarez & Marsal | Washington, District of Columbia | Corp Strategy | 4 | New |
+| 2026-12-11 | [Individual Equity Strategy Intern (Summer 2027)](https://jobright.ai/jobs/info/6a51917778e364789ca5a436) | Corient | Boston, Massachusetts | Corp Strategy | 4 | New |
+| 2026-12-11 | [Summer 2027 Mars Snacking MBA Marketing and Brand Management Internship](https://careers.mars.com/us/en/job/R152836/Summer-2027-Mars-Snacking-MBA-Marketing-and-Brand-Management-Internship) | Mars | Newark, New Jersey | CPG Brand | 4 | New |
 ---
 
 ## Companies to Watch
