@@ -289,6 +289,15 @@ Full strategy in [`about-me/creative-builder-strategy.md`](../about-me/creative-
 | 2026-12-11 | [Associate, Public Sector Services (PSS)](https://interninsider.me/internships/alvarez-marsal/associate-public-sector-services-pss-3dcfdb70-26b9-4b9a-93fd-a2c4e692241a) | Alvarez & Marsal | Washington, District of Columbia | Corp Strategy | 4 | New |
 | 2026-12-11 | [Individual Equity Strategy Intern (Summer 2027)](https://jobright.ai/jobs/info/6a51917778e364789ca5a436) | Corient | Boston, Massachusetts | Corp Strategy | 4 | New |
 | 2026-12-11 | [Summer 2027 Mars Snacking MBA Marketing and Brand Management Internship](https://careers.mars.com/us/en/job/R152836/Summer-2027-Mars-Snacking-MBA-Marketing-and-Brand-Management-Internship) | Mars | Newark, New Jersey | CPG Brand | 4 | New |
+| 2026-12-12 | [Summer 2027 Intern - Americas Division MBA 66062](https://www.jobilize.com/job/us-ks-olathe-summer-2027-intern-americas-division-mba-66062-simon) | Simon Kucher | Olathe, Kansas | Consulting | 4 | New |
+| 2026-12-12 | [2027 Finance and Accounting Advisory Services Consulting Internship](https://careers.plantemoran.com/2027-finance-and-accounting-advisory-services-consulting-internship/job/36988C3001987ECE6632D9421DB1E274) | Plante Moran | Southfield, Michigan | Consulting | 4 | New |
+| 2026-12-12 | [Geospatial Digital Consulting Intern (Summer 2027)](https://careerservices.fas.harvard.edu/jobs/arup-geospatial-digital-consulting-intern-summer-2027/) | ARUP | New York, New York | Consulting | 4 | New |
+| 2026-12-12 | [Pharmacy Strategy Summer Intern - Chicago - College Program 2027](https://careers.marsh.com/global/en/job/R_375268/Pharmacy-Strategy-Summer-Intern-Chicago-College-Program-2027) | Mercer | Chicago, Illinois | Corp Strategy | 4 | New |
+| 2026-12-12 | [Healthcare Consulting Internship, Advanced-Degree Students, Class of 2028](https://www.linkedin.com/jobs/view/healthcare-consulting-internship-advanced-degree-students-class-of-2028-at-ecg-management-consultants-4494771679) | ECG Management Consultants | Boston, Massachusetts | Consulting | 4 | New |
+| 2026-12-12 | [MBA Intern Finance & Strategy Leadership Development Program (Summer 2027)](https://talents.vaia.com/companies/biospace/washington/mba-intern-finance-strategy-leadership-development-program-summer-2027-274990524/) | BioSpace | Washington, District of Columbia | General Mgmt | 4 | New |
+| 2026-12-12 | [MBA Brand Marketing Intern – Product Launch & Strategy](https://www.mediabistro.com/jobs/3543900142-mba-brand-marketing-intern-product-launch-strategy) | Henkel Benelux SA | Culver City, California | CPG Brand | 4 | New |
+| 2026-12-12 | [MBA Brand Marketing Intern](https://interninsider.me/internships/rocket/mba-brand-marketing-intern-df932347-1905-4770-ba4a-1d52f98f65b4) | Rocket | Detroit, Michigan | CPG Brand | 4 | New |
+| 2026-12-12 | [Associate Marketing Manager MBA Recent Graduate Summer 2027](https://www.jobilize.com/job/us-ca-oakland-associate-marketing-manager-mba-recent-graduate-summer) | Clorox Corporation | Oakland, California | Growth | 4 | New |
 ---
 
 ## Companies to Watch
