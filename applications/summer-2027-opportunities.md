@@ -298,6 +298,9 @@ Full strategy in [`about-me/creative-builder-strategy.md`](../about-me/creative-
 | 2026-12-12 | [MBA Brand Marketing Intern – Product Launch & Strategy](https://www.mediabistro.com/jobs/3543900142-mba-brand-marketing-intern-product-launch-strategy) | Henkel Benelux SA | Culver City, California | CPG Brand | 4 | New |
 | 2026-12-12 | [MBA Brand Marketing Intern](https://interninsider.me/internships/rocket/mba-brand-marketing-intern-df932347-1905-4770-ba4a-1d52f98f65b4) | Rocket | Detroit, Michigan | CPG Brand | 4 | New |
 | 2026-12-12 | [Associate Marketing Manager MBA Recent Graduate Summer 2027](https://www.jobilize.com/job/us-ca-oakland-associate-marketing-manager-mba-recent-graduate-summer) | Clorox Corporation | Oakland, California | Growth | 4 | New |
+| 2026-12-13 | [Summer 2027 Intern - Americas Division MBA 84118](https://www.jobilize.com/job/us-ut-salt-lake-summer-2027-intern-americas-division-mba-84118-simon) | Simon Kucher | Salt Lake City, Utah | Consulting | 4 | New |
+| 2026-12-13 | [Capco Summer Internship Program - Sales - CHI 2027](https://talents.vaia.com/companies/capco/chicago/capco-summer-internship-program-sales-chi-2027-277066422/) | Capco | Chicago, Illinois | Corp Strategy | 4 | New |
+| 2026-12-13 | [Visa Consulting & Analytics (Customer Experience Practice), MBA Intern](https://interninsider.me/internships/visa/visa-consulting-analytics-customer-experience-practice-mba-intern-b24e8670-2183-4142-8673-8b95928dc627) | Visa | Atlanta, Georgia | Consulting | 4 | New |
 ---
 
 ## Companies to Watch
